@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>Resident Evil 4 - 2005</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -14,18 +14,22 @@
   <nav id="navbar">
     <div class="nav-inner">
       <a href="#hero" class="nav-logo">RE4</a>
-      <div class="nav-links">
+      <div class="nav-links" id="navLinks">
         <a href="#history">History</a>
-        <a href="#beta">The Lost Versions</a>
-        <a href="#lore">Lore Drops</a>
+        <a href="#beta">Lost Versions</a>
+        <a href="#lore">Lore</a>
+        <a href="#enemies">Enemies</a>
+        <a href="#characters">Characters</a>
         <a href="#modding">Modding</a>
-        <a href="#tow">TOW Mods</a>
+        <a href="#tow">TOW</a>
         <a href="#timeline">Timeline</a>
+        <a href="#merchant">Merchant</a>
       </div>
-      <button class="nav-toggle">☰</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
     </div>
   </nav>
 
+  <!-- HERO -->
   <section id="hero">
     <div class="hero-overlay"></div>
     <div class="hero-content">
@@ -39,6 +43,7 @@
     </div>
   </section>
 
+  <!-- HISTORY -->
   <section id="history">
     <div class="section-header">
       <h2>History of a Revolution</h2>
@@ -49,28 +54,18 @@
         <p>Resident Evil 4 began development in 1999 for the PlayStation 2. What followed was one of the most turbulent development cycles in gaming history. Four complete versions of the game were discarded before Shinji Mikami took over as director and delivered the masterpiece we know today.</p>
         <p>The first version, directed by Hideki Kamiya, was deemed too far removed from Resident Evil's identity — it eventually became <em>Devil May Cry</em>. Subsequent versions included the "Castle" scenario (a fever-dream survival horror), and the infamous "Hook Man" hallucination build (internally called Biohazard 3.5) that featured psychological horror elements and ghostly enemies.</p>
         <p>Mikami shifted the series from fixed cameras to an over-the-shoulder third-person perspective, introduced the context-sensitive action controls, and moved the setting from zombie-infested urban environments to rural Spain. The result was a radical departure that reinvented the franchise and birthed the modern third-person shooter.</p>
+        <p>The game shipped on January 11, 2005 in Japan. It would go on to sell over 15 million copies across every major platform, spawning countless imitators and defining a generation of action games. Every over-the-shoulder shooter you play today — Gears of War, Dead Space, The Last of Us — owes a debt to RE4.</p>
       </div>
       <div class="stats-grid">
-        <div class="stat">
-          <span class="stat-num" data-target="4">0</span>
-          <span class="stat-label">Discarded Versions</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num" data-target="6">0</span>
-          <span class="stat-label">Years in Development</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num" data-target="15.2">0</span>
-          <span class="stat-label">Million Copies Sold</span>
-        </div>
-        <div class="stat">
-          <span class="stat-num" data-target="2005">0</span>
-          <span class="stat-label">The Year That Changed Everything</span>
-        </div>
+        <div class="stat"><span class="stat-num" data-target="4">0</span><span class="stat-label">Discarded Versions</span></div>
+        <div class="stat"><span class="stat-num" data-target="6">0</span><span class="stat-label">Years in Development</span></div>
+        <div class="stat"><span class="stat-num" data-target="15.2">0</span><span class="stat-label">Million Copies Sold</span></div>
+        <div class="stat"><span class="stat-num" data-target="12">0</span><span class="stat-label">Game of the Year Awards</span></div>
       </div>
     </div>
   </section>
 
+  <!-- LOST VERSIONS -->
   <section id="beta" class="dark">
     <div class="section-header">
       <h2>The Lost Versions</h2>
@@ -101,45 +96,228 @@
     </div>
   </section>
 
+  <!-- LORE -->
   <section id="lore">
     <div class="section-header">
       <h2>Crazy Lore Drops</h2>
       <div class="divider"></div>
+      <p class="section-desc">The deeper story behind the parasite, the cult, and the conspiracy.</p>
     </div>
     <div class="lore-container">
-      <div class="lore-item">
-        <div class="lore-icon">☠</div>
-        <h3>Las Plagas — The Mind-Controlling Parasite</h3>
-        <p>Unlike the T-Virus which creates mindless zombies, Las Plagas is a sentient parasitic organism that bonds with its host's nervous system. Infected individuals retain intelligence, speech, and combat skills — they can use weapons, coordinate attacks, and even drive vehicles. The parasite is ancient, discovered centuries ago by a tribe that worshipped it as a deity. The Los Illuminados cult, led by Osmund Saddler, weaponized it to create an army of loyal followers.</p>
+
+      <div class="lore-block">
+        <h3 class="lore-block-title">The Parasite: Las Plagas</h3>
+        <div class="lore-grid">
+          <div class="lore-item">
+            <h4>What Makes It Different</h4>
+            <p>Unlike the T-Virus which creates mindless zombies, Las Plagas is a sentient parasitic organism that bonds with its host's nervous system. The host retains full intelligence — speech, combat skills, strategic thinking. Infected villagers can use weapons, coordinate flanking maneuvers, and even drive vehicles. This is why the Ganados are so much more dangerous than standard zombies — they're not mindless, they're organized.</p>
+          </div>
+          <div class="lore-item">
+            <h4>Ancient Origins</h4>
+            <p>The parasite is not a modern bioweapon — it is ancient, discovered centuries ago by a primitive tribe that worshipped it as a deity. Archaeological evidence suggests Las Plagas existed since at least the medieval period, with the parasite being passed down through generations of hosts. Saddler discovered a preserved sample during an excavation and spent years reactivating and weaponizing the dormant organisms.</p>
+          </div>
+          <div class="lore-item">
+            <h4>How Infection Works</h4>
+            <p>The Plagas parasite is implanted into a host through a violent process — typically via a large insect-like carrier (the Plagas itself) that forces its way down the victim's throat. The parasite then attaches to the host's spinal cord and brainstem, integrating with the nervous system. Once bonded, the host becomes completely subservient to the dominant Plagas (controlled by Saddler), but retains enough autonomy to function normally in society — making it the perfect infiltration tool.</p>
+          </div>
+          <div class="lore-item">
+            <h4>The Plaga Types</h4>
+            <p>There are multiple Plaga variants. The standard Plaga controls human hosts and can be killed with enough trauma to the host's head or spine. The dominant Plaga (the one controlling the entire hive) resides within Saddler and can telepathically command all others. There are also Plaga variants that mutate hosts into monstrous forms — the Colmillos (wolf-like beasts), the Novistadors (insectoid spies), and the Gigante (a hulking brute created by implanting a Plaga into an already-large human).</p>
+          </div>
+        </div>
       </div>
-      <div class="lore-item">
-        <div class="lore-icon">⚔</div>
-        <h3>The Los Illuminados Cult</h3>
-        <p>A fanatical religious sect operating from a remote Spanish village, Los Illuminados ("The Enlightened Ones") seek to spread Las Plagas worldwide. Their leader, Osmund Saddler, is a charismatic megalomaniac who believes the parasite is a gift from God. The cult has deep roots — Saddler recovered a sample of Las Plagas from an archaeological dig and spent years perfecting the infestation process. Villagers are indoctrinated through a combination of religious ceremony and parasitic implantation.</p>
+
+      <div class="lore-block">
+        <h3 class="lore-block-title">The Cult: Los Illuminados</h3>
+        <div class="lore-grid">
+          <div class="lore-item">
+            <h4>Who They Are</h4>
+            <p>A fanatical religious sect operating from a remote Spanish village, Los Illuminados ("The Enlightened Ones") seek to spread Las Plagas worldwide. The cult has deep roots in the region — what appears to be a simple rural community is actually a fully indoctrinated army. Every villager, from the elderly woman selling fish to the chainsaw-wielding maniac, is a loyal member of the cult.</p>
+          </div>
+          <div class="lore-item">
+            <h4>Osmund Saddler</h4>
+            <p>The charismatic leader of Los Illuminados. Saddler is a master manipulator who uses religious rhetoric to control his followers while harboring a god complex. He believes Las Plagas is a gift from a higher power and that he is the chosen vessel to spread it across the world. In early drafts, Saddler was a former Umbrella executive who had undergone experimental Plagas implantation himself, achieving a symbiotic bond that gave him near-psychic abilities — including telepathic communication with all Plaga hosts and long-range control over the dominant parasite within Ashley.</p>
+          </div>
+          <div class="lore-item">
+            <h4>Indoctrination Process</h4>
+            <p>Villagers are converted through a combination of religious ceremony and parasitic implantation. The process begins with spiritual indoctrination — Saddler's preachers fill the village with sermons about enlightenment and salvation. Then comes the physical phase: the Plaga is implanted, and the host experiences excruciating pain followed by complete mental subjugation. They become paradoxically more alive than zombies — they eat, sleep, socialize, farm — but they exist only to serve the cult's goals.</p>
+          </div>
+          <div class="lore-item">
+            <h4>Hierarchy</h4>
+            <p>The cult has a clear power structure. At the top is Saddler, the absolute ruler. Below him are the chief enforcers: Bitores Mendez (the village chief), Lord Ramon Salazar (the castle steward), and Jack Krauser (the military strategist). Below them are the zealot priests who oversee the villagers. At the bottom are the regular Ganados — the converted masses who form the cult's army. Ada Wong infiltrates this hierarchy as a "guest," operating outside it for her own purposes.</p>
+          </div>
+        </div>
       </div>
-      <div class="lore-item">
-        <div class="lore-icon">🧬</div>
-        <h3>The Connection to Umbrella</h3>
-        <p>While Las Plagas is not Umbrella's creation, the two are connected. Umbrella researcher and founder Oswell E. Spencer sought a way to control his viral bioweapons — Las Plagas offered that control. Saddler's cult obtained the parasite sample through Umbrella's black-market bioweapon trade. In a deleted script version, the final showdown was meant to reveal that Umbrella orchestrated the entire kidnapping to test Las Plagas as a weapon.</p>
+
+      <div class="lore-block">
+        <h3 class="lore-block-title">Conspiracies & Hidden Depths</h3>
+        <div class="lore-grid">
+          <div class="lore-item">
+            <h4>Ashley's Blood Type</h4>
+            <p>Ashley Graham isn't just the president's daughter — her rare AB negative blood type makes her the perfect host for the dominant Plagas strain. Saddler's plan was never just ransom. He intended to implant a controlled Plagas in Ashley, return her to the White House, and effectively place a mind-controlled agent at the heart of the US government. Leon discovering this conspiracy elevates the story from simple rescue mission to geopolitical thriller — he's not just saving a girl, he's preventing a hostile takeover of the US presidency.</p>
+          </div>
+          <div class="lore-item">
+            <h4>Umbrella's Shadow</h4>
+            <p>While Las Plagas is not Umbrella's creation, the pharmaceutical giant's influence pervades the story. Oswell E. Spencer, Umbrella's founder, long sought a way to control his viral bioweapons — Las Plagas offered that precise control through its hive-mind properties. Saddler obtained his Plagas sample through Umbrella's black-market bioweapon trade network. In a deleted script version, the final showdown was meant to reveal that Umbrella orchestrated Ashley's kidnapping as a field test for Plagas-based bioweaponry.</p>
+          </div>
+          <div class="lore-item">
+            <h4>Ada Wong — The Triple Agent</h4>
+            <p>Ada's motives are never fully clear. She is sent by her mysterious employer (later confirmed to be Albert Wesker) to secure a Las Plagas sample. She helps Leon repeatedly — saving his life at the church, giving him the location of Ashley's chamber, and ultimately shooting Saddler with the rocket launcher — but always on her own terms. The original Japanese script hints at deeper layers: Ada carries guilt over someone she lost (possibly her lover or brother from before RE2), and her connection to Wesker is more adversarial than loyal. She is neither hero nor villain — she is survival incarnate.</p>
+          </div>
+          <div class="lore-item">
+            <h4>The Novistadors — Saddler's Eyes</h4>
+            <p>The Novistadors are insectoid Plaga mutants that act as Saddler's living surveillance network. They are invisible when still, can fly silently, and see in complete darkness. More than just enemies, they represent Saddler's omniscience — he can see through their eyes, hear through their ears, and track Leon's every move. This explains how Saddler always seems one step ahead. The psychic link between Saddler and the Novistadors is a remnant of the deleted psychic powers from his original backstory.</p>
+          </div>
+          <div class="lore-item">
+            <h4>Wesker's Grand Plan</h4>
+            <p>Albert Wesker, the series' recurring antagonist, is the shadow puppet master of RE4's story. He survived his apparent death in Resident Evil Code: Veronica by injecting himself with a prototype virus, gaining superhuman speed and strength. His interest in Las Plagas is simple: he wants to combine it with his existing viral enhancement to create the ultimate bioweapon — or cure. Wesker's endgame (explored in RE5) is to use a global bioweapon to cull humanity and reshape the world. The Plagas sample Ada secures in RE4 is a critical piece of that plan.</p>
+          </div>
+          <div class="lore-item">
+            <h4>Leon's PTSD</h4>
+            <p>Six years after Raccoon City, Leon S. Kennedy is a broken man wearing a brave face. The original script included more explicit references to Leon's trauma — nightmares of Raccoon City, survivor's guilt, and a drinking problem he uses to cope. His unwavering determination to save Ashley is not just duty — it's his way of redeeming his failure to save the people of Raccoon City. In the hallucination version (3.5), Leon's psychological damage was the entire focus, with the castle itself being a manifestation of his deteriorating mind.</p>
+          </div>
+        </div>
       </div>
-      <div class="lore-item">
-        <div class="lore-icon">🗝</div>
-        <h3>Ashley's Hidden Role</h3>
-        <p>Ashley Graham isn't just a damsel in distress — her blood type (rare AB negative) makes her the perfect host for the dominant Plagas strain. Saddler's plan was to implant a controlled Plagas in Ashley and return her to the White House, effectively placing a mind-controlled agent at the heart of the US government. Leon discovering this conspiracy is what elevates the story from simple rescue mission to geopolitical thriller.</p>
+
+    </div>
+  </section>
+
+  <!-- ENEMIES -->
+  <section id="enemies" class="dark">
+    <div class="section-header">
+      <h2>Bestiary</h2>
+      <div class="divider"></div>
+      <p class="section-desc">The horrors that inhabit the village, castle, and island.</p>
+    </div>
+    <div class="enemy-grid">
+      <div class="enemy-card">
+        <h3>Ganado</h3>
+        <p class="enemy-type">Standard Infected</p>
+        <p>The basic infected villager. Retains intelligence — uses pitchforks, axes, sickles, and firearms. Communicates with others, sets ambushes, and flank the player.</p>
       </div>
-      <div class="lore-item">
-        <div class="lore-icon">👁</div>
-        <h3>Ada Wong — The Triple Agent</h3>
-        <p>Ada's motives are never fully clear. Sent by her mysterious employer (later revealed to be Albert Wesker), she infiltrates the cult to secure a Las Plagas sample. She helps Leon repeatedly, but always on her own terms. The original Japanese script hints that Ada carries deep guilt over the death of her lover (or brother) from her pre-RE2 past. She is neither hero nor villain — she is survival incarnate.</p>
+      <div class="enemy-card">
+        <h3>Dr. Salvador</h3>
+        <p class="enemy-type">Chainsaw Maniac</p>
+        <p>A bag-headed maniac wielding a running chainsaw. Spawns during high-alert moments. Instant kill on contact. The sound of his chainsaw is designed to induce panic.</p>
       </div>
-      <div class="lore-item">
-        <div class="lore-icon">🌀</div>
-        <h3>The Deleted Saddler Backstory</h3>
-        <p>In early drafts, Saddler was not merely a cult leader — he was a former Umbrella executive who had undergone experimental Plagas implantation himself, achieving a symbiotic bond that gave him near-psychic abilities. He could sense the presence of other Plagas hosts, communicate telepathically with his followers, and control the dominant parasite within Ashley from miles away. This psychic link was cut from the final game but survives in the lore through the Novistadors, which act as Saddler's living surveillance network.</p>
+      <div class="enemy-card">
+        <h3>Colmillos</h3>
+        <p class="enemy-type">Plaga Hound</p>
+        <p>Wolf-like creatures infected with a bestial Plaga strain. They hunt in packs, are extremely fast, and can leap across gaps. Their weak point is the exposed Plaga on their backs.</p>
+      </div>
+      <div class="enemy-card">
+        <h3>Novistador</h3>
+        <p class="enemy-type">Insectoid Spy</p>
+        <p>Flying insectoid Plaga mutants. Nearly invisible when stationary. Act as Saddler's surveillance network. They can see in the dark and swarm the player from above.</p>
+      </div>
+      <div class="enemy-card">
+        <h3>Garrador</h3>
+        <p class="enemy-type">Blind Brute</p>
+        <p>A hulking brute with claws implanted in its forearms. Completely blind — it tracks the player by sound. Walking triggers its hearing. Shooting triggers an instant charge.</p>
+      </div>
+      <div class="enemy-card">
+        <h3>Regenerator</h3>
+        <p class="enemy-type">Unkillable Nightmare</p>
+        <p>A twisted humanoid with extreme regenerative abilities. Limbs grow back. Bullets pass through. The only way to kill it is with the thermal scope to find and shoot the Plagas inside its torso. Its breathing is iconic horror design.</p>
+      </div>
+      <div class="enemy-card">
+        <h3>Iron Maiden</h3>
+        <p class="enemy-type">Regenerator Variant</p>
+        <p>A more advanced Regenerator covered in spikes that shoot outward when it lunges. The spikes impale the player, requiring them to be removed manually. These enemies appear late in the game when resources are scarcest.</p>
+      </div>
+      <div class="enemy-card">
+        <h3>Gigante</h3>
+        <p class="enemy-type">Colossal Brute</p>
+        <p>A massive humanoid mutated by a dominant Plaga strain. Created by implanting the parasite into an already-large individual. Carries a giant club, can rip up the environment, and has a Plaga weak point on its back. Requires strategy, not just firepower.</p>
+      </div>
+      <div class="enemy-card">
+        <h3>El Gigante</h3>
+        <p class="enemy-type">Boss Variant</p>
+        <p>Named boss version of the Gigante. Two are encountered: one in the village (with a Plaga on its back) and one in the castle (with two Plagas). The second El Gigante can also summon swarms of Novistadors.</p>
+      </div>
+      <div class="enemy-card">
+        <h3>Verdugo</h3>
+        <p class="enemy-type">Salazar's Guard</p>
+        <p>An insectoid humanoid creature that serves as Salazar's personal bodyguard. Extremely fast, resistant to damage, and can only be killed by freezing it with liquid nitrogen and then shattering it. Otherwise, it is completely immortal.</p>
+      </div>
+      <div class="enemy-card">
+        <h3>Del Lago</h3>
+        <p class="enemy-type">Lake Monster</p>
+        <p>A massive aquatic Plaga creature that inhabits the lake. Fought in a harpoon-based QTE boss battle on a speedboat. One of the most memorable set-piece fights in gaming.</p>
+      </div>
+      <div class="enemy-card">
+        <h3>Krauser</h3>
+        <p class="enemy-type">Former Ally</p>
+        <p>Jack Krauser, Leon's former colleague and mentor. Betrayed the US government to join Saddler, seeking the power of Las Plagas. His infected arm mutates into a organic blade. The knife fight QTE sequence at the castle is one of the game's most intense moments.</p>
       </div>
     </div>
   </section>
 
+  <!-- CHARACTERS -->
+  <section id="characters">
+    <div class="section-header">
+      <h2>Dramatis Personae</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="char-grid">
+      <div class="char-card">
+        <div class="char-portrait">L</div>
+        <h3>Leon S. Kennedy</h3>
+        <span class="char-role">Protagonist</span>
+        <p>The sole survivor of the Raccoon City incident, now a federal agent. Six years later, he's hardened but haunted. His mission to rescue Ashley Graham becomes a fight for the future of the US government itself.</p>
+      </div>
+      <div class="char-card">
+        <div class="char-portrait">A</div>
+        <h3>Ashley Graham</h3>
+        <span class="char-role">The President's Daughter</span>
+        <p>Abducted by Los Illuminados, Ashley is more than a damsel in distress. Her rare AB negative blood makes her the perfect Plaga host. She helps Leon, solves puzzles, and has moments of genuine courage.</p>
+      </div>
+      <div class="char-card">
+        <div class="char-portrait">A</div>
+        <h3>Ada Wong</h3>
+        <span class="char-role">The Spy</span>
+        <p>Mysterious, capable, and morally ambiguous. Ada works for Wesker but operates by her own code. She saves Leon repeatedly, steals the Plagas sample, and disappears into the night. Her true allegiance is to herself.</p>
+      </div>
+      <div class="char-card">
+        <div class="char-portrait">O</div>
+        <h3>Osmund Saddler</h3>
+        <span class="char-role">Cult Leader</span>
+        <p>Charismatic, megalomaniacal leader of Los Illuminados. Believes Las Plagas is divine and that he is humanity's savior. His psychic connection to the Plaga hive-mind makes him nearly omniscient within his domain.</p>
+      </div>
+      <div class="char-card">
+        <div class="char-portrait">R</div>
+        <h3>Ramon Salazar</h3>
+        <span class="char-role">Castle Steward</span>
+        <p>A decrepit 20-year-old who appears as an elderly dwarf. Heir to the Salazar family, who have guarded the Plagas for generations. He sees Saddler as a prophet and runs the castle with theatrical cruelty.</p>
+      </div>
+      <div class="char-card">
+        <div class="char-portrait">B</div>
+        <h3>Bitores Mendez</h3>
+        <span class="char-role">Village Chief</span>
+        <p>The towering, four-eyed village chief. He oversees the Ganados and answers directly to Saddler. His mutated body can stretch and contort, revealing a massive Plaga in the boss fight. He is the first major hurdle Leon faces.</p>
+      </div>
+      <div class="char-card">
+        <div class="char-portrait">J</div>
+        <h3>Jack Krauser</h3>
+        <span class="char-role">Mercenary</span>
+        <p>Former US special ops and Leon's old mentor. Feared obsolescence and sought power through Las Plagas. His infected arm becomes a bone blade. The knife duel with Leon is one of gaming's most iconic boss encounters.</p>
+      </div>
+      <div class="char-card">
+        <div class="char-portrait">I</div>
+        <h3>Ingrid Hunnigan</h3>
+        <span class="char-role">Handler</span>
+        <p>Leon's radio contact throughout the mission. She provides intel, guidance, and moral support from a remote command center. Calm, professional, and always watching Leon's back from afar.</p>
+      </div>
+      <div class="char-card">
+        <div class="char-portrait">M</div>
+        <h3>The Merchant</h3>
+        <span class="char-role">Arms Dealer</span>
+        <p>Mysterious, omnipresent, and utterly neutral. The Merchant appears at key junctions to buy, sell, and upgrade weapons. He asks no questions, takes all currencies, and his catchphrases are legendary. He is the true hero of RE4.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODDING -->
   <section id="modding" class="dark">
     <div class="section-header">
       <h2>Modding Community</h2>
@@ -147,18 +325,18 @@
       <p class="section-desc">Two decades of passion, creativity, and obsession.</p>
     </div>
     <div class="modding-intro">
-      <p>The RE4 modding community is one of the most dedicated in gaming history. Despite the game's age, new mods are still released weekly. The community spans Nexus Mods, GameBanana, ModDB, and dedicated forums like residentevilmodding.boards.net. Mods range from simple texture swaps to total conversions that rebuild the game from the ground up.</p>
+      <p>The RE4 modding community is one of the most dedicated in gaming history. Despite the game releasing in 2005, new mods are still released weekly. The community spans Nexus Mods, GameBanana, ModDB, and dedicated forums. Mods range from simple texture swaps to total conversions that rebuild the game from the ground up.</p>
     </div>
     <div class="modding-grid">
       <div class="mod-card">
         <h3>RE4 HD Project</h3>
         <p class="mod-author">by Albert Marin & Cris91</p>
-        <p>A years-long labor of love that upscaled every single texture in RE4 using AI-assisted enhancement and manual hand-crafting. The result is a version of RE4 that looks native to modern displays while preserving the original art direction. Every texture was individually reviewed and enhanced.</p>
+        <p>A years-long labor of love that upscaled every single texture in RE4 using AI-assisted enhancement and manual hand-crafting. The result is a version of RE4 that looks native to modern displays while preserving the original art direction. Every single texture was individually reviewed and enhanced.</p>
       </div>
       <div class="mod-card">
         <h3>RE4 Tweaks</h3>
         <p class="mod-author">by nipkownix</p>
-        <p>A comprehensive quality-of-life mod that adds mouse aiming, borderless window, FOV adjustment, QTE fixes, 60 FPS support for menus, and hundreds of configurable options. Considered essential for any modern playthrough of the PC version.</p>
+        <p>Comprehensive quality-of-life mod adding mouse aiming, borderless window, FOV adjustment, QTE fixes, 60 FPS menu support, and hundreds of configurable options. Considered essential for any modern playthrough of the PC version.</p>
       </div>
       <div class="mod-card">
         <h3>Randomizer Mods</h3>
@@ -168,21 +346,22 @@
       <div class="mod-card">
         <h3>Character Replacements</h3>
         <p class="mod-author">Various Modders</p>
-        <p>Thousands of mods replacing Leon, Ashley, Ada, and the Merchant with characters from other games, movies, or original creations. Popular replacements include Leon in his RE2 remake appearance, Ada in her RE6 costume, and total meme replacements like Thomas the Tank Engine or Shrek.</p>
+        <p>Thousands of mods replacing Leon, Ashley, Ada, and the Merchant with characters from other games, movies, or original creations. Popular replacements include Leon in his RE2 remake appearance, Ada in her RE6 costume, and meme mods like Thomas the Tank Engine.</p>
       </div>
       <div class="mod-card">
         <h3>Fluffy Mod Manager</h3>
         <p class="mod-author">by FluffyQuack</p>
-        <p>The standard tool for installing RE4 mods. A drag-and-drop manager that handles file conflicts, load order, and mod toggling. Supports RE4 (2005), RE4 Remake (2023), and nearly every other RE engine game.</p>
+        <p>The standard tool for installing RE4 mods. Drag-and-drop manager that handles file conflicts, load order, and mod toggling. Supports RE4 (2005), RE4 Remake (2023), and nearly every other RE Engine game.</p>
       </div>
       <div class="mod-card">
         <h3>Total Conversion Mods</h3>
         <p class="mod-author">Ambitious Community Projects</p>
-        <p>Mods that rebuild RE4 from scratch — new campaigns, new enemies, new stories. "Resident Evil 3.5 Revival" attempts to reconstruct the lost Hook Man version. "Rising of Evil" ports the game to VR with full motion controls. These projects push the boundaries of what modding can achieve.</p>
+        <p>Mods rebuilding RE4 from scratch — new campaigns, enemies, stories. "Resident Evil 3.5 Revival" reconstructs the lost Hook Man version. "Rising of Evil" ports RE4 to VR with full motion controls. These projects push the boundaries of what modding can achieve.</p>
       </div>
     </div>
   </section>
 
+  <!-- TOW -->
   <section id="tow">
     <div class="section-header">
       <h2>TOW — The Original Vision</h2>
@@ -195,22 +374,24 @@
       <div class="tow-highlights">
         <div class="tow-item">
           <h3>RE3.5 Revival Project</h3>
-          <p>The crown jewel of TOW modding. This ongoing project uses datamined beta assets, leaked dev builds, and painstaking reconstruction to recreate the legendary "Biohazard 3.5" hallucination version. The mod restores the Hook Man, the blue-tinted hallucination sequences, the fog-shrouded castle corridors, and the psychological horror mechanics that were scrapped in 2003. It is the closest the world will ever come to playing the RE4 that never was.</p>
+          <p>The crown jewel of TOW modding. This ongoing project uses datamined beta assets, leaked dev builds, and painstaking reconstruction to recreate the legendary "Biohazard 3.5" hallucination version. The mod restores the Hook Man, the blue-tinted hallucination sequences, the fog-shrouded castle corridors, and the psychological horror mechanics scrapped in 2003. It is the closest the world will ever come to playing the RE4 that never was.</p>
         </div>
         <div class="tow-item">
-          <h2 class="tow-section-title">What TOW Restores</h2>
+          <h3>What TOW Restores</h3>
           <ul class="tow-list">
-            <li><strong>Hallucination Sequences</strong> — The blue-tinted reality-warping segments where the environment distorts and enemies appear from nowhere</li>
-            <li><strong>Cut Enemy Types</strong> — Restored beta enemies including the Hook Man, the "Fog Zombies," and scrapped Plagas variants</li>
+            <li><strong>Hallucination Sequences</strong> — Blue-tinted reality-warping segments where the environment distorts and enemies appear from nowhere</li>
+            <li><strong>Cut Enemy Types</strong> — Restored beta enemies including the Hook Man, Fog Zombies, and scrapped Plagas variants</li>
             <li><strong>Deleted Dialogue</strong> — Unused voice lines from Leon, Saddler, and Ada that expand character relationships</li>
-            <li><strong>Alternate Level Layouts</strong> — Maps that follow the original 2003 design documents rather than the final 2005 release</li>
-            <li><strong>Psychological Mechanics</strong> — Sanity effects, visual distortion, and auditory hallucinations that affect gameplay</li>
+            <li><strong>Alternate Level Layouts</strong> — Maps following the original 2003 design documents rather than the 2005 release</li>
+            <li><strong>Psychological Mechanics</strong> — Sanity effects, visual distortion, and auditory hallucinations affecting gameplay</li>
+            <li><strong>Beta Music</strong> — Restored unused tracks and alternate compositions from the development archives</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- TIMELINE -->
   <section id="timeline" class="dark">
     <div class="section-header">
       <h2>Complete Timeline</h2>
@@ -221,62 +402,62 @@
         <div class="timeline-year">1999</div>
         <div class="timeline-content">
           <h4>Development Begins</h4>
-          <p>Capcom starts work on Resident Evil 4 for PlayStation 2. Hideki Kamiya begins prototyping.</p>
+          <p>Capcom starts work on Resident Evil 4 for PS2. Hideki Kamiya begins prototyping the first version.</p>
         </div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2001</div>
         <div class="timeline-content">
           <h4>Devil May Cry Spinoff</h4>
-          <p>Kamiya's version is too action-oriented. Capcom spins it into Devil May Cry. Development restarts.</p>
+          <p>Kamiya's version is too action-oriented. Capcom spins it into Devil May Cry. Development restarts from scratch.</p>
         </div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2002</div>
         <div class="timeline-content">
           <h4>Castle Scenario</h4>
-          <p>Hiroshi Shibata directs the atmospheric "Castle" version featuring a diseased Leon.</p>
+          <p>Hiroshi Shibata directs the atmospheric "Castle" version featuring a diseased Leon exploring a fog-shrouded fortress.</p>
         </div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2003</div>
         <div class="timeline-content">
           <h4>Hook Man Demo (E3)</h4>
-          <p>The hallucination version is shown at E3. Public reaction is mixed. Mikami orders another restart.</p>
+          <p>The hallucination version is shown at E3 to mixed reception. Mikami orders another restart. The Hook Man is abandoned.</p>
         </div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2004</div>
         <div class="timeline-content">
           <h4>Mikami Takes Over</h4>
-          <p>Shinji Mikami becomes director. The over-the-shoulder camera is born. GameCube exclusive announced as part of Capcom Five.</p>
+          <p>Shinji Mikami becomes director. The over-the-shoulder camera is born. GameCube exclusive announced as part of the Capcom Five.</p>
         </div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">Jan 11, 2005</div>
         <div class="timeline-content">
           <h4>Japan Launch</h4>
-          <p>Resident Evil 4 releases on GameCube in Japan. Instant critical acclaim.</p>
+          <p>RE4 launches on GameCube in Japan. Universal critical acclaim. Famitsu scores it 38/40.</p>
         </div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2005-2011</div>
         <div class="timeline-content">
           <h4>Multiplatform Expansion</h4>
-          <p>Ports to PS2, PC, Wii (with Wii Remote aiming), iOS, Android, PS3/Xbox 360 HD versions.</p>
+          <p>Ports to PS2, PC, Wii (with motion controls), iOS, Android, Zeebo, PS3/360 HD versions. Each adds unique features.</p>
         </div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2014</div>
         <div class="timeline-content">
           <h4>Ultimate HD Edition</h4>
-          <p>The definitive PC version with higher resolution textures, 60 FPS, and widescreen support.</p>
+          <p>The definitive PC version with higher-res textures, 60 FPS support, and widescreen. Modding community explodes.</p>
         </div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">2018-2022</div>
         <div class="timeline-content">
-          <h4>HD Project & Modding Renaissance</h4>
+          <h4>HD Project & Mod Renaissance</h4>
           <p>Albert Marin's RE4 HD Project releases. RE4 Tweaks revolutionizes PC modding. A new generation discovers the game.</p>
         </div>
       </div>
@@ -284,110 +465,68 @@
         <div class="timeline-year">Mar 24, 2023</div>
         <div class="timeline-content">
           <h4>RE4 Remake Launches</h4>
-          <p>Capcom's remake sells 10 million+ copies. A new generation experiences the story — but the original 2005 game remains the definitive version for purists and modders alike.</p>
+          <p>Capcom's remake sells 10M+ copies. The original 2005 game remains the definitive version for purists and modders.</p>
         </div>
       </div>
       <div class="timeline-item">
         <div class="timeline-year">Today</div>
         <div class="timeline-content">
           <h4>Still Alive</h4>
-          <p>Two decades later, the RE4 modding community is more active than ever. TOW projects continue. New mods released weekly. The game refuses to die.</p>
+          <p>Two decades later, new mods are released weekly. TOW projects thrive. The game refuses to die.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="features">
+  <!-- ARSENAL -->
+  <section id="merchant">
     <div class="section-header">
       <h2>The RE4 Arsenal</h2>
       <div class="divider"></div>
+      <p class="section-desc">Stranger, I got a lotta good things on sale...</p>
     </div>
     <div class="weapon-grid">
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Punisher</h4>
-        <p>Penetrates through shields and multiple enemies.</p>
-      </div>
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Red9</h4>
-        <p>The fan-favorite pistol with devastating stopping power.</p>
-      </div>
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Blacktail</h4>
-        <p>Compact, fast, and reliable. The balanced choice.</p>
-      </div>
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Matilda</h4>
-        <p>Three-round burst pistol — burns through ammo but shreds enemies.</p>
-      </div>
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Riot Gun</h4>
-        <p>Tighter spread than the standard shotgun, longer range.</p>
-      </div>
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Striker</h4>
-        <p>Automatic shotgun with a 100-shell capacity. Room clearer.</p>
-      </div>
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Broken Butterfly</h4>
-        <p>Magnum revolver. Extreme damage, extreme reload time.</p>
-      </div>
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Killer7</h4>
-        <p>Semi-auto magnum. Seven shots of pure destruction.</p>
-      </div>
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Rocket Launcher</h4>
-        <p>One shot, one kill. Even bosses respect this.</p>
-      </div>
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Chicago Typewriter</h4>
-        <p>Unlockable Thompson submachine gun. Infinite ammo option.</p>
-      </div>
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Handcannon</h4>
-        <p>The ultimate reward. Unlocked by getting five-star rankings in Mercenaries mode on all stages.</p>
-      </div>
-      <div class="weapon-card">
-        <div class="weapon-icon">🔫</div>
-        <h4>Knife</h4>
-        <p>Your first and last friend. Crate destroyer, downed enemy finisher, and escape tool.</p>
-      </div>
+      <div class="weapon-card"><h4>Punisher</h4><p>Penetrates shields and multiple enemies in a single shot.</p></div>
+      <div class="weapon-card"><h4>Red9</h4><p>Fan-favorite pistol with devastating stopping power and a stock attachment.</p></div>
+      <div class="weapon-card"><h4>Blacktail</h4><p>Compact, fast, and reliable. The balanced choice for any situation.</p></div>
+      <div class="weapon-card"><h4>Matilda</h4><p>Three-round burst pistol. Eats ammo but shreds anything in front of it.</p></div>
+      <div class="weapon-card"><h4>Riot Gun</h4><p>Tighter spread and longer range than the standard shotgun. Precision crowd control.</p></div>
+      <div class="weapon-card"><h4>Striker</h4><p>Auto shotgun with 100-shell capacity. Room clearer. Absolute beast.</p></div>
+      <div class="weapon-card"><h4>Broken Butterfly</h4><p>Magnum revolver. Extreme damage, extreme reload time. Worth every spin.</p></div>
+      <div class="weapon-card"><h4>Killer7</h4><p>Semi-auto magnum. Seven rounds of pure destruction. The professional's choice.</p></div>
+      <div class="weapon-card"><h4>Rocket Launcher</h4><p>One shot, one kill. Even bosses respect the rocket launcher. Infinite ammo variant available.</p></div>
+      <div class="weapon-card"><h4>Chicago Typewriter</h4><p>Unlockable Thompson submachine gun. Infinite ammo option after beating the game.</p></div>
+      <div class="weapon-card"><h4>Handcannon</h4><p>The ultimate reward. Five-star Mercenaries rank on every stage. Absolute devastation.</p></div>
+      <div class="weapon-card"><h4>Combat Knife</h4><p>Your first and last friend. Crate destroyer, downed-enemy finisher, escape tool, parry weapon.</p></div>
     </div>
   </section>
 
-  <section id="merchant" class="dark">
+  <!-- MERCHANT QUOTES -->
+  <section class="dark">
     <div class="section-header">
       <h2>"Welcome, Stranger..."</h2>
       <div class="divider"></div>
     </div>
     <div class="merchant-content">
-      <p>No RE4 tribute is complete without the Merchant. The mysterious arms dealer appears at key junctions, always ready to buy, sell, and upgrade. His cryptic catchphrases have become legendary:</p>
+      <p>No RE4 tribute is complete without the Merchant. The mysterious arms dealer appears at key junctions, always ready to do business. His cryptic catchphrases have become legendary across the internet.</p>
       <div class="merchant-quotes">
         <blockquote>"What're ya buyin'?"</blockquote>
         <blockquote>"Hehehe... thank you!"</blockquote>
         <blockquote>"I got a lotta good things on sale, stranger!"</blockquote>
         <blockquote>"Not enough cash, stranger..."</blockquote>
         <blockquote>"Come back anytime!"</blockquote>
+        <blockquote>"Got some rare things on sale, stranger!"</blockquote>
+        <blockquote>"Stranger... stranger... now THAT'S a weapon!"</blockquote>
       </div>
     </div>
   </section>
 
+  <!-- FOOTER -->
   <footer>
     <div class="footer-inner">
       <p>Resident Evil 4 &copy; 2005 CAPCOM CO., LTD. All rights reserved.</p>
       <p>This is a fan tribute website. Not affiliated with Capcom.</p>
-      <p class="footer-tagline">Built with obsession for the greatest game ever made.</p>
+      <p class="footer-tagline">Built with pure obsession for the greatest game ever made.</p>
     </div>
   </footer>
 
